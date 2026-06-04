@@ -1,0 +1,11 @@
+# Packrift Cartonization Constraint Atlas
+
+> Public Packrift cartonization and shipping-constraint atlas.
+
+- Root: https://packrift-cartonization-constraint-atlas.vercel.app/
+- Methodology: https://packrift-cartonization-constraint-atlas.vercel.app/methodology/
+- CSV: https://packrift-cartonization-constraint-atlas.vercel.app/data/cartonization-constraint-atlas.csv
+- JSON: https://packrift-cartonization-constraint-atlas.vercel.app/data/cartonization-constraint-atlas.json
+- JSONL: https://packrift-cartonization-constraint-atlas.vercel.app/data/cartonization-constraint-atlas.jsonl
+- Sitemap: https://packrift-cartonization-constraint-atlas.vercel.app/sitemap.xml
+- Agent manifest: https://packrift-cartonization-constraint-atlas.vercel.app/agent-manifest.json

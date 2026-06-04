@@ -1,0 +1,14 @@
+{
+  "name": "packrift-cartonization-constraint-atlas",
+  "title": "Packrift Cartonization Constraint Atlas",
+  "resources": [
+    {
+      "path": "data/cartonization-constraint-atlas.csv",
+      "format": "csv"
+    },
+    {
+      "path": "data/cartonization-constraint-atlas.json",
+      "format": "json"
+    }
+  ]
+}

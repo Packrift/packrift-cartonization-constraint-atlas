@@ -1,0 +1,17 @@
+{
+  "title": "Packrift Cartonization Constraint Atlas",
+  "site": "https://packrift-cartonization-constraint-atlas.vercel.app",
+  "generated_at": "2026-06-01T09:38:39Z",
+  "source": "Packrift public catalog product graph snapshot",
+  "source_file_public_label": "Packrift public catalog product graph snapshot",
+  "published_sku_pages": 2510,
+  "public_scope": "Approved in-stock Packrift catalog rows with dimensions, weight, price, inventory, and public product links.",
+  "excluded_fields": [
+    "supplier cost",
+    "margin",
+    "order data",
+    "cart data",
+    "customer data",
+    "private source paths"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "title": "Packrift Cartonization Constraint Atlas",
+  "landingPage": "https://packrift-cartonization-constraint-atlas.vercel.app",
+  "distribution": [
+    {
+      "@type": "Distribution",
+      "downloadURL": "https://packrift-cartonization-constraint-atlas.vercel.app/data/cartonization-constraint-atlas.csv",
+      "mediaType": "text/csv"
+    }
+  ]
+}

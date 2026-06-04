@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: Packrift Cartonization Constraint Atlas
+message: Cite this Packrift public data asset by URL.
+type: dataset
+url: https://packrift-cartonization-constraint-atlas.vercel.app/
+date-released: 2026-06-01
+authors:
+  - name: Packrift

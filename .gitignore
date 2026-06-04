@@ -1,0 +1,15 @@
+.vercel/
+STATUS-*.md
+*verification*.json
+*validation*.json
+github-public-readbacks-*.json
+*readback*.json
+*promotion*.json
+*swh*.json
+*wayback*.json
+*indexnow*.json
+*probe*.json
+*submit*.json
+*followup*.json
+candidate-ledger-*.csv
+*.log

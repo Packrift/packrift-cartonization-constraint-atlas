@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-06-01T09:38:39Z",
+  "site": "https://packrift-cartonization-constraint-atlas.vercel.app",
+  "stats": {
+    "generated_at": "2026-06-01T09:38:39Z",
+    "source": "Packrift public catalog product graph snapshot",
+    "source_rows": 12929,
+    "published_sku_pages": 2510,
+    "families": 9,
+    "product_types": 15,
+    "parcel_bands": {
+      "compact-parcel": 1461,
+      "large-parcel": 250,
+      "oversize-review": 214,
+      "standard-parcel": 585
+    },
+    "density_bands": {
+      "dense-pack": 1892,
+      "low-density": 155,
+      "standard-density": 370,
+      "very-low-density": 93
+    },
+    "volume_bands": {
+      "250-to-999-cu-in": 762,
+      "sub-250-cu-in": 665,
+      "1000-to-2999-cu-in": 493,
+      "3000-to-7999-cu-in": 362,
+      "8000-plus-cu-in": 228
+    },
+    "sitemap_url_count": 2580
+  },
+  "sitemap_url_count": 2580
+}

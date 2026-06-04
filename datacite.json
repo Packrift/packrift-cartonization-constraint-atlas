@@ -1,0 +1,18 @@
+{
+  "titles": [
+    {
+      "title": "Packrift Cartonization Constraint Atlas"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Packrift"
+    }
+  ],
+  "publisher": "Packrift",
+  "publicationYear": "2026",
+  "types": {
+    "resourceTypeGeneral": "Dataset"
+  },
+  "url": "https://packrift-cartonization-constraint-atlas.vercel.app"
+}

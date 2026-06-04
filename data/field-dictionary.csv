@@ -1,0 +1,12 @@
+field,meaning
+sku,Packrift SKU
+title,Public product title
+family,Catalog family
+product_type,Catalog product type
+"length_in,width_in,height_in",Public catalog dimensions in inches
+shipping_weight_lb,Public shipping weight from catalog feed
+cubic_in,Computed length x width x height
+dimensional_weight_lb,Computed cube / 139 review metric
+parcel_band,Simple non-carrier parcel review band
+density_band,Weight divided by cubic feet band
+dim_delta_band,Dimensional weight minus actual weight band

@@ -1,0 +1,14 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Packrift Cartonization Constraint Atlas",
+  "name_for_model": "packrift_cartonization_constraint_atlas",
+  "description_for_human": "Public Packrift cartonization and shipping-constraint atlas.",
+  "description_for_model": "Use this public Packrift atlas to inspect SKU dimensions, cube, dimensional weight, density, and constraint bands.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-cartonization-constraint-atlas.vercel.app/openapi.json"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "count_treatment": {
+    "duplicates": "do not count raw/API/readme/browser duplicate views, source atlas routes, sitemap URLs, Wayback captures, sidecars, IndexNow receipts, Packrift.com product pages, or local source folder separately",
+    "github_repo": "count as one verified third-party source surface only after public GitHub readback passes",
+    "software_heritage": "count as one submitted/pending SWH surface after accepted request; promote to verified non-GitHub archive/source surface only after succeeded/full with non-null snapshot"
+  },
+  "excluded_from_public_repo": [
+    ".vercel",
+    ".vercel/**",
+    ".vercelignore",
+    "vercel.json",
+    "vercel-*.log",
+    "vercel-*.json",
+    "STATUS-*.md",
+    "build_cartonization_constraint_atlas.py",
+    "*.mjs",
+    "candidate-ledger-*.csv",
+    "*probe*.json",
+    "*probes*.json",
+    "*recheck*.json",
+    "*submit*.json",
+    "*followup*.json",
+    "*indexnow*.json",
+    "*wayback*.json",
+    "surface-recheck-*.json",
+    "nothumansearch-live-recheck-*.json",
+    "live-submit-indexnow-agentmanifest-*.json"
+  ],
+  "generated_at": "2026-06-04T03:46:15Z",
+  "included_public_corpus": {
+    "constraint_band_html_pages_including_index": 1,
+    "density_band_html_pages_including_index": 5,
+    "dimensional_weight_gap_html_pages_including_index": 5,
+    "family_html_pages_including_index": 10,
+    "html_files": 2561,
+    "parcel_band_html_pages_including_index": 5,
+    "product_type_html_pages_including_index": 16,
+    "public_package_files_before_checksums_regen": 2587,
+    "sku_html_pages": 2510,
+    "volume_band_html_pages_including_index": 6
+  },
+  "public_boundary": "already-public static Cartonization Constraint Atlas corpus only; local deployment/proof/build artifacts and private commerce material excluded",
+  "repo": "https://github.com/Packrift/packrift-cartonization-constraint-atlas",
+  "source_build_summary": "build-summary.json",
+  "source_site": "https://packrift-cartonization-constraint-atlas.vercel.app/"
+}
